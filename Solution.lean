@@ -189,7 +189,10 @@ def sigmaStar (g : ℕ) (q : ℝ) : ℝ := (1 - q ^ (g - 1)) / (q * (1 - q ^ (g 
 
 /-- Predecessor of member `i` on a ring of `g` members: `i - 1`, and `g - 1` for `i = 0`. -/
 def hcPred {g : ℕ} (i : Fin g) : Fin g :=
-  ⟨if (i : ℕ) = 0 then g - 1 else (i : ℕ) - 1, by have := i.isLt; split_ifs <;> omega⟩
+  ⟨if (i : ℕ) = 0 then g - 1 else (i : ℕ) - 1,
+    iteInduction (motive := fun n : ℕ => n < g)
+      (fun _ => Nat.sub_lt (Nat.zero_lt_of_lt i.isLt) Nat.one_pos)
+      (fun _ => Nat.lt_of_le_of_lt (Nat.sub_le _ _) i.isLt)⟩
 
 /-- Cyclic catalytic flux `φ(x) = ∑ᵢ xᵢ x_{i-1}`. -/
 def hcPhi {g : ℕ} (x : Fin g → ℝ) : ℝ := ∑ i, x i * x (hcPred i)
