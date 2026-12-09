@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OriginOfLife.StochasticCorrector.viable_prob_le",
+    "OriginOfLife.StochasticCorrector.renewal_rowsum_le",
+    "OriginOfLife.StochasticCorrector.floor_specRad_lt_one",
+    "OriginOfLife.StochasticCorrector.specRad_le_of_test",
+    "OriginOfLife.StochasticCorrector.sum_geneWeight_le",
+    "OriginOfLife.StochasticCorrector.geometricCoop_admissible",
+    "OriginOfLife.StochasticCorrector.harmonicCoop_admissible",
+    "OriginOfLife.StochasticCorrector.minimumCoop_admissible",
+    "OriginOfLife.StochasticCorrector.collapse_specRad_lt_one",
+    "OriginOfLife.StochasticCorrector.collapse_rate_le",
+    "OriginOfLife.StochasticCorrector.collapse_uniform",
+    "OriginOfLife.StochasticCorrector.fluidH_plateau",
+    "OriginOfLife.StochasticCorrector.fluid_tendsto_plateau",
+    "OriginOfLife.StochasticCorrector.fluid_tendsto_zero",
+    "OriginOfLife.StochasticCorrector.linkage_root",
+    "OriginOfLife.StochasticCorrector.laplace_exp_holding",
+    "OriginOfLife.StochasticCorrector.slow_parasites_iff",
+    "OriginOfLife.StochasticCorrector.slow_parasites_g2",
+    "OriginOfLife.StochasticCorrector.sigmaStar_tendsto",
+    "OriginOfLife.StochasticCorrector.bulk_log_ratio_deriv_ge",
+    "OriginOfLife.StochasticCorrector.bulk_not_permanent",
+    "OriginOfLife.StochasticCorrector.hc_drift_nonneg",
+    "OriginOfLife.StochasticCorrector.hc_logprod_mono",
+    "OriginOfLife.StochasticCorrector.hc_persistent",
+    "OriginOfLife.StochasticCorrector.hc_drift_neg_ge5",
+    "OriginOfLife.StochasticCorrector.hc_jacobian_hasDeriv",
+    "OriginOfLife.StochasticCorrector.hc_unstable_ge5"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
